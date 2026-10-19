@@ -1,0 +1,27 @@
+# Cloudflare Pages headers.
+# Deliberately NOT using `immutable` on /assets/* — the filenames aren't
+# content-hashed, and content.js is the file that gets edited most. A long
+# immutable cache would leave visitors on a stale copy for months.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), interest-cohort=()
+
+# edited often — revalidate quickly
+/assets/js/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
+/assets/css/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
+# artwork and clips change rarely; purge the Cloudflare cache after a swap
+/assets/img/*
+  Cache-Control: public, max-age=604800
+
+/assets/video/*
+  Cache-Control: public, max-age=604800
+
+/
+  Cache-Control: public, max-age=0, must-revalidate

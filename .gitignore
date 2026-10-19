@@ -1,0 +1,25 @@
+# Local editor / tooling config — not part of the site
+.claude/
+
+# Source masters. These are the originals the build scripts read from; the
+# site never serves them and they run to ~106 MB. They stay on the machine
+# that has them — after adding more, re-run tools/import-videos.py and commit
+# the generated thumbnails and previews instead.
+assets/video/source/*.mp4
+assets/video/source/*.mov
+assets/video/source/*.m4v
+assets/video/source/*.webm
+assets/video/source/*.mkv
+assets/img/videos/source/*.jpg
+assets/img/videos/source/*.jpeg
+assets/img/videos/source/*.png
+assets/img/videos/source/*.webp
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python bytecode from the build scripts
+__pycache__/
+*.pyc

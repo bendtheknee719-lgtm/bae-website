@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>BAE — More Worlds Await</title>
+<meta name="description" content="BAE makes AI-generated viral entertainment: movies, memes and your favourite universes mashed together into short videos for TikTok and Instagram. Watch the chaos, or hire BAE for branded content.">
+<meta name="theme-color" content="#08060B">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://baestation.com/">
+
+<!-- Social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BAE">
+<meta property="og:title" content="BAE — More Worlds Await">
+<meta property="og:description" content="Movies, memes and your favourite characters collide in AI-generated chaos. Welcome to the internet according to BAE.">
+<meta property="og:url" content="https://baestation.com/">
+<meta property="og:image" content="https://baestation.com/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The BAE wordmark and the words more worlds await, surrounded by a collage of vertical video posters.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BAE — More Worlds Await">
+<meta name="twitter:description" content="AI-generated mashups of movies, memes and internet chaos. New videos on TikTok and Instagram.">
+<meta name="twitter:image" content="https://baestation.com/assets/img/og-image.png">
+
+<link rel="icon" href="assets/img/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/brand/favicon-180.png">
+
+<!-- the wordmark is the largest paint in the hero, so start it early -->
+<link rel="preload" as="image" href="assets/img/brand/bae-logo.webp" type="image/webp" fetchpriority="high">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Marks the document as scripted so scroll-reveals can start hidden.
+     Without JS the `js` class never lands and all content renders visible. -->
+<script>document.documentElement.className += " js";</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "BAE",
+  "description": "Creator of AI-generated viral entertainment videos mashing up movies, television, memes and internet culture.",
+  "url": "https://baestation.com/",
+  "email": "thebaestation@proton.me",
+  "sameAs": [
+    "https://www.tiktok.com/@itsbaeai",
+    "https://www.instagram.com/its.bae.ok"
+  ]
+}
+</script>
+</head>
+
+<body>
+<a class="skip" href="#videos">Skip to the videos</a>
+
+<!-- ============================================================ SVG MOTIFS -->
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <symbol id="m-burst" viewBox="0 0 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+        <path d="M50 4v24M50 72v24M4 50h24M72 50h24M17 17l17 17M66 66l17 17M83 17 66 34M34 66 17 83"/>
+      </g>
+      <path d="M50 24l7 17 18 2-13 12 4 18-16-9-16 9 4-18-13-12 18-2z" fill="currentColor"/>
+    </symbol>
+    <symbol id="m-spiral" viewBox="0 0 100 100">
+      <path d="M50 50a6 6 0 1 1 6-6 14 14 0 0 1-14 14 24 24 0 0 1-24-24 34 34 0 0 1 34-34 44 44 0 0 1 44 44" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="m-eye" viewBox="0 0 100 100">
+      <path d="M4 50s18-26 46-26 46 26 46 26-18 26-46 26S4 50 4 50z" fill="none" stroke="currentColor" stroke-width="4"/>
+      <circle cx="50" cy="50" r="15" fill="currentColor"/>
+      <circle cx="44" cy="44" r="5" fill="#000" opacity=".55"/>
+    </symbol>
+    <symbol id="m-bolt" viewBox="0 0 100 100">
+      <path d="M58 4 24 56h20l-8 40 36-56H50l10-36z" fill="currentColor"/>
+    </symbol>
+    <symbol id="m-orbit" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="14" fill="currentColor"/>
+      <g fill="none" stroke="currentColor" stroke-width="3">
+        <ellipse cx="50" cy="50" rx="46" ry="19"/>
+        <ellipse cx="50" cy="50" rx="46" ry="19" transform="rotate(60 50 50)"/>
+        <ellipse cx="50" cy="50" rx="46" ry="19" transform="rotate(120 50 50)"/>
+      </g>
+    </symbol>
+    <symbol id="m-tv" viewBox="0 0 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="4">
+        <rect x="8" y="32" width="84" height="56" rx="10"/>
+        <path d="M30 32 48 12M70 32 52 12"/>
+        <path d="M20 48h40M20 60h28M20 72h34"/>
+      </g>
+      <circle cx="78" cy="56" r="6" fill="currentColor"/>
+      <circle cx="78" cy="74" r="6" fill="currentColor"/>
+    </symbol>
+    <symbol id="m-ring" viewBox="0 0 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="4">
+        <circle cx="50" cy="50" r="44"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="18"/>
+      </g>
+      <circle cx="50" cy="50" r="6" fill="currentColor"/>
+    </symbol>
+    <symbol id="m-drip" viewBox="0 0 100 100">
+      <path d="M8 14h84v34c0 10-10 8-14 16s-8 18-18 18-12-12-20-12-10 14-20 10S8 62 8 52z" fill="currentColor"/>
+      <g fill="currentColor"><circle cx="30" cy="90" r="5"/><circle cx="62" cy="94" r="4"/><circle cx="82" cy="84" r="3"/></g>
+    </symbol>
+    <symbol id="m-grid" viewBox="0 0 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="3">
+        <path d="M50 20 2 98M50 20 98 98M50 20 26 98M50 20 74 98"/>
+        <path d="M14 98h72M22 78h56M30 60h40M37 44h26"/>
+      </g>
+    </symbol>
+    <symbol id="m-star" viewBox="0 0 100 100">
+      <path d="M50 2l12 30 32 4-24 22 7 32-27-16-27 16 7-32-24-22 32-4z" fill="currentColor"/>
+    </symbol>
+    <symbol id="m-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></symbol>
+    <symbol id="m-tiktok" viewBox="0 0 24 24">
+      <path d="M15.6 2.8h-2.7v11.6a2.55 2.55 0 1 1-2.55-2.55c.26 0 .5.04.75.11V9.3a5.15 5.15 0 1 0 4.5 5.1V8.2a5.2 5.2 0 0 0 3.4 1.3V7.05A3.15 3.15 0 0 1 15.6 3.9z" fill="currentColor"/>
+    </symbol>
+    <symbol id="m-instagram" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.9">
+        <rect x="3" y="3" width="18" height="18" rx="5.2"/>
+        <circle cx="12" cy="12" r="4.1"/>
+      </g>
+      <circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/>
+    </symbol>
+    <symbol id="m-mail" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.9">
+        <rect x="2.5" y="4.5" width="19" height="15" rx="3"/>
+        <path d="m3.5 7 8.5 6 8.5-6"/>
+      </g>
+    </symbol>
+    <symbol id="m-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h12m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<div class="cursor" id="cursor" aria-hidden="true"><i></i></div>
+
+<!-- =================================================================== NAV -->
+<header class="nav" id="nav">
+  <a class="nav__mark" href="#top" aria-label="BAE — back to top">
+    <picture>
+      <source srcset="assets/img/brand/bae-logo.webp" type="image/webp">
+      <img src="assets/img/brand/bae-logo.png" alt="" width="1240" height="597" decoding="async">
+    </picture>
+  </a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="#videos">Videos</a>
+    <a href="#work">Work with BAE</a>
+  </nav>
+  <a class="nav__cta" href="#videos">
+    <span>Watch the chaos</span>
+    <svg aria-hidden="true"><use href="#m-play"></use></svg>
+  </a>
+</header>
+
+<main id="top">
+
+<!-- ================================================================== HERO -->
+<section class="hero" id="hero">
+
+  <!-- generated collage — content comes from assets/js/content.js -->
+  <div class="hero__stage" id="heroStage" aria-hidden="true"></div>
+
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__scrim" aria-hidden="true"></div>
+
+  <div class="stickers" aria-hidden="true">
+    <span class="sticker sticker--1"><svg><use href="#m-star"></use></svg></span>
+    <span class="sticker sticker--2">no way</span>
+    <span class="sticker sticker--3"><svg><use href="#m-burst"></use></svg></span>
+    <span class="sticker sticker--4">100% ai</span>
+    <span class="sticker sticker--5"><svg><use href="#m-star"></use></svg></span>
+  </div>
+
+  <div class="hero__content">
+    <p class="eyebrow reveal">AI-generated mashups <i>·</i> new drops on TikTok &amp; Instagram</p>
+
+    <h1 class="hero__h1">
+      <span class="sr-only">BAE — more worlds await.</span>
+      <picture class="wordmark reveal">
+        <source srcset="assets/img/brand/bae-logo.webp" type="image/webp">
+        <img src="assets/img/brand/bae-logo.png" alt="" width="1240" height="597"
+             fetchpriority="high" decoding="async">
+      </picture>
+      <picture class="hero__slogan reveal">
+        <source srcset="assets/img/brand/slogan.webp" type="image/webp">
+        <img src="assets/img/brand/slogan.png" alt="" width="880" height="226" decoding="async">
+      </picture>
+    </h1>
+
+    <p class="hero__copy reveal">
+      Movies, memes and your favourite characters collide in AI-generated chaos.
+      Welcome to the internet according to BAE.
+    </p>
+
+    <div class="hero__ctas reveal">
+      <a class="btn btn--primary" href="#videos">
+        <span>Watch the chaos</span>
+        <svg aria-hidden="true"><use href="#m-play"></use></svg>
+      </a>
+      <a class="btn btn--ghost" href="#work">
+        <span>Work with BAE</span>
+        <svg aria-hidden="true"><use href="#m-arrow"></use></svg>
+      </a>
+    </div>
+
+    <ul class="hero__chips reveal">
+      <li>mashups</li><li>fake trailers</li><li>cursed crossovers</li><li>branded chaos</li>
+    </ul>
+  </div>
+
+  <a class="scrollcue" href="#videos" aria-label="Scroll to the videos">
+    <span>scroll</span><i aria-hidden="true"></i>
+  </a>
+</section>
+
+<!-- ================================================================ TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track" id="tickerTrack"></div>
+</div>
+
+<!-- ============================================================== SHOWCASE -->
+<section class="showcase" id="videos">
+  <header class="sechead">
+    <p class="eyebrow reveal"><span class="num">01</span> the feed</p>
+    <h2 class="reveal">Two channels. <em>Zero</em> restraint.</h2>
+    <p class="sechead__copy reveal">
+      Everything BAE makes lands on TikTok and Instagram first. Pick a side —
+      or follow both and let the algorithm sort it out.
+    </p>
+  </header>
+
+  <div class="channels">
+
+    <article class="channel channel--tiktok reveal">
+      <header class="channel__head">
+        <span class="channel__badge"><svg aria-hidden="true"><use href="#m-tiktok"></use></svg></span>
+        <div class="channel__id">
+          <h3>TikTok</h3>
+          <a class="channel__handle" data-social="tiktok-handle" href="https://www.tiktok.com/@itsbaeai" rel="noopener noreferrer me" target="_blank">@itsbaeai</a>
+        </div>
+      </header>
+      <p class="channel__blurb" data-social="tiktok-blurb">Daily mashups, cursed crossovers and edits that should not exist.</p>
+      <div class="rail" data-rail="tiktok" tabindex="0" role="group" aria-label="Featured TikTok videos"></div>
+      <a class="btn btn--tiktok" data-social="tiktok-url" href="https://www.tiktok.com/@itsbaeai" rel="noopener noreferrer me" target="_blank">
+        <span>Follow on TikTok</span>
+        <svg aria-hidden="true"><use href="#m-arrow"></use></svg>
+      </a>
+    </article>
+
+    <article class="channel channel--instagram reveal">
+      <header class="channel__head">
+        <span class="channel__badge"><svg aria-hidden="true"><use href="#m-instagram"></use></svg></span>
+        <div class="channel__id">
+          <h3>Instagram</h3>
+          <a class="channel__handle" data-social="instagram-handle" href="https://www.instagram.com/its.bae.ok" rel="noopener noreferrer me" target="_blank">@its.bae.ok</a>
+        </div>
+      </header>
+      <p class="channel__blurb" data-social="instagram-blurb">Reels, posters and behind-the-scenes from the BAE multiverse.</p>
+      <div class="rail" data-rail="instagram" tabindex="0" role="group" aria-label="Featured Instagram reels"></div>
+      <a class="btn btn--instagram" data-social="instagram-url" href="https://www.instagram.com/its.bae.ok" rel="noopener noreferrer me" target="_blank">
+        <span>Follow on Instagram</span>
+        <svg aria-hidden="true"><use href="#m-arrow"></use></svg>
+      </a>
+    </article>
+
+  </div>
+</section>
+
+<!-- ================================================================ COLLAB -->
+<section class="collab" id="work">
+  <div class="collab__inner">
+    <p class="eyebrow reveal"><span class="num">02</span> branded content</p>
+
+    <h2 class="collab__h2 reveal">
+      Want your brand <br>to go <em data-text="viral">viral</em><span class="qmark">?</span>
+    </h2>
+
+    <p class="collab__copy reveal">
+      From unexpected mashups to scroll-stopping branded videos, BAE creates content
+      designed to entertain, surprise and get people talking. Got a wild idea?
+      Let&rsquo;s make it happen.
+    </p>
+
+    <ul class="collab__services reveal">
+      <li>branded mashups</li>
+      <li>fake trailers</li>
+      <li>product cameos</li>
+      <li>AI-generated ads</li>
+      <li>series &amp; episodics</li>
+      <li>whatever this is</li>
+    </ul>
+
+    <div class="pitch reveal">
+      <p class="pitch__label">Need a starting point?</p>
+      <p class="pitch__line" id="pitchLine" aria-live="polite">
+        <span>your mascot</span> <em>as an 80s action hero</em> <span>narrated by a very serious man</span>
+      </p>
+      <button class="pitch__btn" id="pitchBtn" type="button">
+        <svg aria-hidden="true"><use href="#m-burst"></use></svg>
+        <span>Remix the idea</span>
+      </button>
+    </div>
+
+    <div class="contacts reveal">
+      <a class="contact contact--tiktok" data-social="tiktok-url" href="https://www.tiktok.com/@itsbaeai" rel="noopener noreferrer" target="_blank">
+        <svg class="contact__icon" aria-hidden="true"><use href="#m-tiktok"></use></svg>
+        <span class="contact__k">DM on TikTok</span>
+        <span class="contact__v" data-social="tiktok-handle">@itsbaeai</span>
+      </a>
+      <a class="contact contact--instagram" data-social="instagram-url" href="https://www.instagram.com/its.bae.ok" rel="noopener noreferrer" target="_blank">
+        <svg class="contact__icon" aria-hidden="true"><use href="#m-instagram"></use></svg>
+        <span class="contact__k">DM on Instagram</span>
+        <span class="contact__v" data-social="instagram-handle">@its.bae.ok</span>
+      </a>
+      <a class="contact contact--mail" data-social="email-url" href="mailto:thebaestation@proton.me?subject=BAE%20x%20your%20brand">
+        <svg class="contact__icon" aria-hidden="true"><use href="#m-mail"></use></svg>
+        <span class="contact__k">Email the inbox</span>
+        <span class="contact__v" data-social="email">thebaestation@proton.me</span>
+      </a>
+    </div>
+
+    <p class="collab__smallprint reveal">
+      No viral guarantees — nobody can promise that. Just genuinely strange,
+      genuinely watchable content, made fast.
+    </p>
+  </div>
+</section>
+
+</main>
+
+<!-- ================================================================ FOOTER -->
+<footer class="footer">
+  <div class="footer__top">
+    <a class="footer__mark" href="#top" aria-label="BAE — back to top">
+      <picture>
+        <source srcset="assets/img/brand/bae-logo.webp" type="image/webp">
+        <img src="assets/img/brand/bae-logo.png" alt="" width="1240" height="597" loading="lazy" decoding="async">
+      </picture>
+    </a>
+    <nav class="footer__links" aria-label="BAE elsewhere">
+      <a data-social="tiktok-url" href="https://www.tiktok.com/@itsbaeai" rel="noopener noreferrer me" target="_blank">
+        <svg aria-hidden="true"><use href="#m-tiktok"></use></svg><span>TikTok</span>
+      </a>
+      <a data-social="instagram-url" href="https://www.instagram.com/its.bae.ok" rel="noopener noreferrer me" target="_blank">
+        <svg aria-hidden="true"><use href="#m-instagram"></use></svg><span>Instagram</span>
+      </a>
+      <a data-social="email-url" href="mailto:thebaestation@proton.me?subject=BAE%20x%20your%20brand">
+        <svg aria-hidden="true"><use href="#m-mail"></use></svg><span data-social="email">thebaestation@proton.me</span>
+      </a>
+    </nav>
+  </div>
+  <p class="footer__tagline">
+    <picture>
+      <source srcset="assets/img/brand/slogan.webp" type="image/webp">
+      <img src="assets/img/brand/slogan.png" alt="more worlds await." width="880" height="226" loading="lazy" decoding="async">
+    </picture>
+  </p>
+  <div class="footer__legal">
+    <p>&copy; <span id="year">2026</span> BAE. Made for the algorithm, loved by the internet.</p>
+    <p>Video slots are placeholders until real uploads land.</p>
+  </div>
+</footer>
+
+<script src="assets/js/content.js"></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
